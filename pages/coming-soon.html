@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 Station Expansion Coming Soon | Stratos</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <section class="page-hero min-h-[78vh] flex items-center">
+      <div class="page-hero-inner text-center">
+        <div class="page-eyebrow mx-auto">Network Expansion &bull; Q1 2027</div>
+        <h1 class="mx-auto">New Gulf &amp; APAC Flagship FBO Terminals Launching Soon</h1>
+        <p class="mx-auto mb-10">
+          Dedicated electric-GSE ramps, private CIQ lounges, and 24/7 heated hangarage opening across Riyadh, Doha, and Tokyo Haneda.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-xl mx-auto mb-10">
+          <div class="p-4 rounded-2xl bg-white/10 border border-white/20 backdrop-blur">
+            <div id="cdDays" class="text-3xl font-bold text-white">42</div>
+            <div class="text-xs uppercase tracking-wider text-sky-300 mt-1">Days</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/10 border border-white/20 backdrop-blur">
+            <div id="cdHours" class="text-3xl font-bold text-white">00</div>
+            <div class="text-xs uppercase tracking-wider text-sky-300 mt-1">Hours</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/10 border border-white/20 backdrop-blur">
+            <div id="cdMins" class="text-3xl font-bold text-white">00</div>
+            <div class="text-xs uppercase tracking-wider text-sky-300 mt-1">Minutes</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-white/10 border border-white/20 backdrop-blur">
+            <div id="cdSecs" class="text-3xl font-bold text-white">00</div>
+            <div class="text-xs uppercase tracking-wider text-sky-300 mt-1">Seconds</div>
+          </div>
+        </div>
+
+        <form id="comingSoonNotifyForm" class="hero-action-bar mx-auto" novalidate>
+          <input type="email" id="comingSoonEmail" placeholder="Enter work email for launch priority..." required />
+          <button type="submit" class="hero-action-btn">Notify Me</button>
+        </form>
+        <p id="comingSoonMsg" class="mt-3 text-sm text-sky-300" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

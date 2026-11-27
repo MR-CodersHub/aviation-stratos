@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive &amp; Diplomatic Flight Support Stratos</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <meta name="description" content="Bespoke FBO handling, diplomatic overflight permits, and 24/7 executive flight dispatch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Niche Hero -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-eyebrow">Stratos Executive &bull; IS-BAH Stage III</div>
+        <h1>Discreet FBO Handling &amp; Diplomatic Flight Support</h1>
+        <p>
+          Engineered specifically for private flight departments, head-of-state missions, and ultra-long-range business jets requiring sub-10-minute curb-to-cabin turnarounds.
+        </p>
+        <form class="hero-action-bar mt-8" id="heroDispatchForm" novalidate style="margin-inline: 0;">
+          <input
+            type="text"
+            id="heroDispatchInput"
+            placeholder="Tail registration or destination ICAO (e.g. KTEB)"
+            aria-label="Tail registration or ICAO"
+            required
+          />
+          <button type="submit" class="hero-action-btn">Book Executive Trip</button>
+        </form>
+        <div class="hero-action-feedback" id="heroDispatchFeedback" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Executive Metrics -->
+    <section class="metrics-strip">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-value">8 min</div>
+            <div class="metric-label">Average Curb-to-Cabin Transfer</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">65+</div>
+            <div class="metric-label">Private FBO Partner Lounges</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">100%</div>
+            <div class="metric-label">Discreet Manifest Confidentiality</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">2 hr</div>
+            <div class="metric-label">Short-Notice Permit Turnaround</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: What Makes Executive Division Unique -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Why Executive Operators Choose Us</span>
+          <h2 class="section-title">One Dedicated Trip Manager Per Tail</h2>
+          <p class="section-desc">
+            Unlike automated broker portals, every executive mission is assigned a senior licensed dispatcher who owns permits, slots, catering, and ramp supervision end-to-end.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
+            <h3>Diplomatic &amp; VVIP Security</h3>
+            <p>Private customs &amp; immigration clearance, screened apron vehicles, and NDA-bound ramp personnel.</p>
+            <a href="service-details.html?id=vip-concierge" class="card-link">VIP Concierge Details &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i data-lucide="fuel" class="w-6 h-6"></i></div>
+            <h3>Contract Fuel &amp; SAF Uplift</h3>
+            <p>Preferred into-plane Jet-A1 rates and Sustainable Aviation Fuel blending across 120+ airports.</p>
+            <a href="service-details.html?id=flight-dispatch" class="card-link">Dispatch &amp; Fuel Details &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i data-lucide="clock" class="w-6 h-6"></i></div>
+            <h3>Dynamic Itinerary Flexibility</h3>
+            <p>Instant ETD revisions, alternate airport stand-by, and late-night slot extensions handled in real time.</p>
+            <a href="service-details.html?id=permits-clearance" class="card-link">Permits &amp; Slots &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Dispatch Center Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="split-showcase">
+          <div>
+            <span class="section-kicker">Live Cockpit Support</span>
+            <h2 class="section-title">Real-Time EFB Sync &amp; Hangarage Coordination</h2>
+            <p class="section-desc">
+              Flight plans, NOTAMs, and weather briefs push straight to ForeFlight or Jeppesen while our ramp team prepares heated hangar space and crew rest transfers.
+            </p>
+            <ul class="check-list">
+              <li><span class="check-icon">&#10003;</span><span>Heated hangarage reservations for Gulfstream, Global, and Falcon fleets</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Michelin-grade executive catering sourced near every hub</span></li>
+              <li><span class="check-icon">&#10003;</span><span>Single consolidated post-trip invoice with zero hidden CAA markups</span></li>
+            </ul>
+            <a href="pricing.html" class="btn-primary">Compare Trip Support Plans</a>
+          </div>
+          <div class="showcase-image-wrap">
+            <img src="../assets/images/flight-support.jpg" alt="Executive jet on tarmac viewed from Stratos flight dispatch center" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Operator Testimonials & CTA -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Client Endorsements</span>
+          <h2 class="section-title">Trusted by Chief Pilots &amp; Flight Departments</h2>
+        </div>
+        <div class="grid-2 mb-12">
+          <article class="card">
+            <p class="italic text-base" style="color: var(--ink-secondary);">
+              "Stratos secured a 4-country diplomatic revision in 55 minutes when our Genevaâ€“Riyadh schedule shifted mid-flight. Their ramp team had the limousine doorside before engines spooled down."
+            </p>
+            <div class="font-bold text-sm" style="color: var(--ink-primary);">Capt. David Mercer â€” Chief Pilot, Sovereign Jet Group</div>
+          </article>
+          <article class="card">
+            <p class="italic text-base" style="color: var(--ink-secondary);">
+              "Having one OCC desk manage both our winter de-icing slots in Zurich and FBO turnaround in Dubai saved our dispatchers countless hours every month."
+            </p>
+            <div class="font-bold text-sm" style="color: var(--ink-primary);">Nadia Mansour â€” Flight Operations Manager, Horizon Executive</div>
+          </article>
+        </div>
+
+        <div class="cta-banner">
+          <div>
+            <h2>Plan Your Next Executive or Diplomatic Mission</h2>
+            <p>Speak directly with a Stratos Executive Trip Coordinator available 24/7.</p>
+          </div>
+          <a href="contact.html?ref=Executive%20Flight%20Support" class="header-cta" style="padding: 0.9rem 1.8rem;">Request Trip Brief</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

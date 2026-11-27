@@ -1,0 +1,219 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stratos Aviation &amp; Airport Services</title>
+  <link rel="icon" type="image/png" href="assets/images/stratos-logo.png" />
+  <meta name="description" content="Global ground handling, 24/7 flight support, and aviation consultancy across 120+ international airports." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Panoramic Window Hero (Preserved Design) -->
+    <section class="window-hero" aria-label="Introduction">
+      <div class="hero-window-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          <span>120+ Global Airports &bull; 24/7 OCC</span>
+        </div>
+
+        <h1 class="hero-title">
+          Precision in Every <span class="fade-word">Turnaround</span> &amp; Flight
+        </h1>
+
+        <p class="hero-subtitle">
+          Integrated ground handling, global flight support, and strategic aviation consultancy engineered for commercial carriers, executive fleets, and cargo operators.
+        </p>
+
+        <form class="hero-action-bar" id="heroDispatchForm" novalidate>
+          <input
+            type="text"
+            id="heroDispatchInput"
+            placeholder="Enter work email or Airport ICAO (e.g. EGLL)"
+            aria-label="Work email or Airport ICAO code"
+            required
+          />
+          <button type="submit" class="hero-action-btn">Request Dispatch</button>
+        </form>
+        <div class="hero-action-feedback" id="heroDispatchFeedback" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Operational Metrics Strip -->
+    <section class="metrics-strip" aria-label="Operational Key Figures">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-value">120+</div>
+            <div class="metric-label">International Airports Covered</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">99.4%</div>
+            <div class="metric-label">On-Time Turnaround Rate</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">24/7/365</div>
+            <div class="metric-label">Live Flight Dispatch &amp; OCC</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">ISAGO</div>
+            <div class="metric-label">&amp; IS-BAH Stage III Certified</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Core Service Pillars -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Core Capabilities</span>
+          <h2 class="section-title">End-to-End Aviation &amp; Airport Operations</h2>
+          <p class="section-desc">
+            From ramp-side aircraft servicing to overflight permits and terminal readiness advisory, every mission is coordinated through one accountable desk.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <i data-lucide="plane-takeoff" class="w-6 h-6"></i>
+            </div>
+            <h3>Ground Handling</h3>
+            <p>
+              Ramp marshalling, passenger &amp; VIP concierge, baggage and cargo loading, de-icing, GPU/ASU power, and precision turnaround management.
+            </p>
+            <a href="pages/service-details.html?id=ramp-marshalling" class="card-link">Explore Ground Handling &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <i data-lucide="compass" class="w-6 h-6"></i>
+            </div>
+            <h3>Flight Support</h3>
+            <p>
+              Rapid overflight and landing permits, computerized flight planning, Jet-A1 fuel release, slot coordination, and 24/7 operational control.
+            </p>
+            <a href="pages/service-details.html?id=permits-clearance" class="card-link">Explore Flight Support &rarr;</a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <i data-lucide="building-2" class="w-6 h-6"></i>
+            </div>
+            <h3>Aviation Consultancy</h3>
+            <p>
+              Airport operations optimization, FBO development, Safety Management Systems (SMS), and IATA ISAGO / IS-BAH audit readiness.
+            </p>
+            <a href="pages/service-details.html?id=aviation-consultancy" class="card-link">Explore Consultancy &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Ramp & Dispatch Synergy Split Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="split-showcase">
+          <div class="showcase-image-wrap">
+            <img src="assets/images/ground-handling.jpg" alt="Commercial aircraft undergoing coordinated ramp turnaround with ground support equipment" loading="lazy" />
+          </div>
+
+          <div>
+            <span class="section-kicker">Ramp &amp; Dispatch Synergy</span>
+            <h2 class="section-title">Zero-Friction Turnarounds Across Every Station</h2>
+            <p class="section-desc">
+              Delays on the tarmac ripple across your entire network. Our station managers and flight dispatchers operate on a unified real-time timeline so every fuel truck, tug, and permit is synchronized before wheels-down.
+            </p>
+            <ul class="check-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                <span>Dedicated turnaround coordinators for narrow-body, wide-body, and executive jets</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                <span>Direct liaison with civil aviation authorities for urgent &amp; AOG clearances</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                <span>Transparent post-flight billing and single-invoice station consolidation</span>
+              </li>
+            </ul>
+            <div class="flex gap-4 flex-wrap">
+              <a href="pages/about.html" class="btn-primary">Our Capabilities</a>
+              <a href="pages/industries.html" class="btn-outline">Industries Served</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Sectors & Global Station Network -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Global Network</span>
+          <h2 class="section-title">Trusted Across Commercial, Cargo &amp; Executive Fleets</h2>
+          <p class="section-desc">
+            Four 24/7 Operations Control Centers coordinate regional ramp stations across Europe, the Middle East, Asia-Pacific, and the Americas.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon"><i data-lucide="plane" class="w-6 h-6"></i></div>
+            <h3>Commercial &amp; ACMI Carriers</h3>
+            <p>High-frequency turnaround teams, DCS check-in staffing, and seasonal charter station activation.</p>
+            <a href="pages/industries.html" class="card-link">View Aviation Sectors &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i data-lucide="crown" class="w-6 h-6"></i></div>
+            <h3>Executive &amp; VVIP Aviation</h3>
+            <p>Dedicated FBO tarmac transfers, diplomatic clearances, and bespoke cabin provisioning.</p>
+            <a href="pages/home-2.html" class="card-link">Explore Executive Division &rarr;</a>
+          </article>
+          <article class="card">
+            <div class="card-icon"><i data-lucide="package" class="w-6 h-6"></i></div>
+            <h3>Air Cargo &amp; Cold-Chain</h3>
+            <p>Main-deck ULD high-loaders, IATA CEIV pharma monitoring, and priority freighter permits.</p>
+            <a href="pages/pricing.html" class="card-link">See Station Pricing &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Need Immediate Handling or Operational Advisory?</h2>
+            <p>
+              Connect with our 24/7 Operations Control Center for ramp handling, permits, fuel, or a tailored aviation consultancy briefing.
+            </p>
+          </div>
+          <a href="pages/contact.html" class="header-cta" style="padding: 0.9rem 1.8rem; font-size: 0.95rem;">
+            Request Consultation
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="src/js/navbar.js"></script>
+  <script src="src/js/footer.js"></script>
+  <script src="src/js/form-validation.js"></script>
+  <script src="src/js/main.js"></script>
+</body>
+</html>

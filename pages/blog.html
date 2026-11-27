@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aviation Insights &amp; Blog Stratos</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Blog Hero -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-eyebrow">Operational Briefings &amp; Insights</div>
+        <h1>Aviation Intelligence for Dispatchers &amp; Station Leaders</h1>
+        <p>
+          Field notes on IATA ISAGO compliance, ramp electrification, winter de-icing, and global permit corridors written by our active operational directors.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Featured Briefing -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="split-showcase">
+          <div class="showcase-image-wrap">
+            <img src="../assets/images/ground-handling.jpg" alt="IATA ISAGO Ground Operations Audit" />
+          </div>
+          <div>
+            <span class="section-kicker">Featured Briefing &bull; Safety &amp; Compliance</span>
+            <h2 class="section-title">Preparing Your Ground Station for IATA ISAGO Renewal in 30 Days</h2>
+            <p class="section-desc">
+              A practical 4-week checklist covering load control documentation, GSE daily inspection logs, and ramp wing-walking compliance.
+            </p>
+            <div class="mt-6">
+              <a href="blog-details.html?id=isago-audit-readiness" class="btn-primary">Read Full Briefing &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Client-Side Search & Filter Bar + Dynamic Article Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+          <div class="tabs-bar mb-0" role="tablist" aria-label="Filter articles by category">
+            <button class="tab-btn active" data-blog-filter="all" type="button">All Topics</button>
+            <button class="tab-btn" data-blog-filter="Safety & Compliance" type="button">Safety &amp; Compliance</button>
+            <button class="tab-btn" data-blog-filter="Ground Operations" type="button">Ground Operations</button>
+            <button class="tab-btn" data-blog-filter="Flight Support" type="button">Flight Support</button>
+            <button class="tab-btn" data-blog-filter="Aviation Consultancy" type="button">Consultancy</button>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <input
+              type="search"
+              id="blogSearchInput"
+              placeholder="Search briefings..."
+              aria-label="Search aviation blog articles"
+              class="w-full pl-10 pr-4 py-2.5 rounded-full border text-sm focus:outline-none focus:border-sky-500"
+              style="background: var(--surface); border-color: var(--border-subtle); color: var(--ink-primary);"
+            />
+            <i data-lucide="search" class="w-4 h-4 absolute left-3.5 top-3" style="color: var(--ink-muted);"></i>
+          </div>
+        </div>
+
+        <div id="blogGridMount" class="grid-3"></div>
+        <div id="blogEmptyState" class="hidden text-center py-12">
+          <p class="text-lg font-semibold" style="color: var(--ink-primary);">No matching briefings found.</p>
+          <p class="text-sm mt-1" style="color: var(--ink-muted);">Try clearing your search term or selecting All Topics.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Editorial Contributors -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Editorial Board</span>
+          <h2 class="section-title">Written by Licensed Practitioners</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Capt. Henrik Lindqvist</h3>
+            <p>Director of Safety &amp; Compliance â€” 18 years in ISAGO/IS-BAH auditing and winter ramp operations.</p>
+          </article>
+          <article class="card">
+            <h3>Marcus Thorne</h3>
+            <p>Head of Global OCC â€” Leads 24/7 flight dispatch, AOG diversion response, and Eurocontrol routing.</p>
+          </article>
+          <article class="card">
+            <h3>Dr. Julian Vance</h3>
+            <p>Principal Airport Consultant â€” Advises airport authorities on ORAT, apron geometry, and GSE sizing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Have an Operational Challenge We Should Cover?</h2>
+            <p>Request a tailored technical briefing or schedule an advisory call with our consultancy directors.</p>
+          </div>
+          <a href="contact.html" class="header-cta" style="padding: 0.9rem 1.8rem;">Contact Editorial &amp; Ops</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/data.js"></script>
+  <script src="../src/js/blog.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

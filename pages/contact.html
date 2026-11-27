@@ -1,0 +1,201 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Dispatch Stratos Aviation &amp; Airport Services</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-eyebrow">24/7 Dispatch &amp; Enquiries</div>
+        <h1>Service Enquiries &amp; Consultation Requests</h1>
+        <p>
+          Submit a handling request, permit brief, or aviation consultancy enquiry. Our Operations Control Center responds to active flight requests within 15 minutes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: Validated Enquiry Form & Regional Dispatch Hubs -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="form-card">
+            <h2 class="text-2xl font-bold mb-1" style="color: var(--ink-primary);">Submit Service Request</h2>
+            <p class="text-sm mb-6" style="color: var(--ink-muted);">
+              Fields marked * are validated before dispatch routing.
+            </p>
+
+            <form id="serviceEnquiryForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="enquiryName">Full Name *</label>
+                  <input type="text" id="enquiryName" required placeholder="Capt. Elena Vance" />
+                  <span class="field-error" id="errName"></span>
+                </div>
+                <div class="form-group">
+                  <label for="enquiryCompany">Airline / Operator / Organization *</label>
+                  <input type="text" id="enquiryCompany" required placeholder="Nordic Air Charter" />
+                  <span class="field-error" id="errCompany"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="enquiryEmail">Work Email *</label>
+                  <input type="email" id="enquiryEmail" required placeholder="dispatch@operator.aero" />
+                  <span class="field-error" id="errEmail"></span>
+                </div>
+                <div class="form-group">
+                  <label for="enquiryPhone">Phone / Ops Line</label>
+                  <input type="tel" id="enquiryPhone" placeholder="+44 20 7946 0000" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="enquiryService">Service Division *</label>
+                  <select id="enquiryService" required>
+                    <option value="Ground Handling">Ground Handling</option>
+                    <option value="Flight Support & Permits">Flight Support &amp; Permits</option>
+                    <option value="Aviation Consultancy">Aviation Consultancy</option>
+                    <option value="Fuel & Slot Coordination">Fuel &amp; Slot Coordination</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="enquiryIcao">Airport ICAO / Route</label>
+                  <input type="text" id="enquiryIcao" placeholder="e.g. EGSS -> OMDW" />
+                  <span class="field-error" id="errIcao"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="enquiryNotes">Aircraft Type, Schedule &amp; Requirements</label>
+                <textarea id="enquiryNotes" rows="4" placeholder="Aircraft registration/type, ETA/ETD (UTC), ground equipment, or consultancy scope..."></textarea>
+              </div>
+
+              <label class="aog-toggle">
+                <input type="checkbox" id="aogUrgent" />
+                <span>Priority AOG / Short-Notice Mission (Departure within 6 hours)</span>
+              </label>
+
+              <button type="submit" class="btn-primary" style="width: 100%;">Send Service Enquiry</button>
+
+              <div class="form-success-banner" id="contactSuccessBanner" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="flex flex-col gap-6">
+            <article class="card">
+              <div class="card-icon"><i data-lucide="headphones" class="w-6 h-6"></i></div>
+              <h3>Global Operations Control (24/7)</h3>
+              <p class="mb-3">Immediate support for permits, handling, fuel, and AOG diversions.</p>
+              <p class="font-semibold mb-1" style="color: var(--ink-primary);">ops@Stratos</p>
+              <p class="font-semibold mb-1" style="color: var(--ink-primary);">+44 20 7946 0821</p>
+              <p class="text-xs mb-0" style="color: var(--ink-muted);">SITA: LONSTXH &bull; AFTN: EGSSSTRX</p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon"><i data-lucide="map-pin" class="w-6 h-6"></i></div>
+              <h3>Regional Dispatch Hubs</h3>
+              <ul class="check-list" style="margin: 0.5rem 0 0;">
+                <li><span class="check-icon">&#9992;</span><span><strong>London Stansted (EGSS)</strong> â€” Terminal Ops Building, Hangar 4, UK</span></li>
+                <li><span class="check-icon">&#9992;</span><span><strong>Dubai Al Maktoum (OMDW)</strong> â€” Aviation District South, UAE</span></li>
+                <li><span class="check-icon">&#9992;</span><span><strong>Singapore Seletar (WSSL)</strong> â€” Aerospace Park East, Singapore</span></li>
+                <li><span class="check-icon">&#9992;</span><span><strong>New York Teterboro (KTEB)</strong> â€” Industrial Ave, NJ, USA</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Headquarters Location & Map Overview -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Global Headquarters</span>
+          <h2 class="section-title">London Stansted (EGSS) Command &amp; Airside Map</h2>
+          <p class="section-desc">
+            51.8860&deg; N, 0.2389&deg; E &bull; Stansted Airport, Essex CM24 1QW, United Kingdom â€” Direct airside access via Gate 12.
+          </p>
+        </div>
+        <div class="card p-0 overflow-hidden">
+          <div class="grid-2 items-center">
+            <div class="p-8">
+              <h3>Visiting Our European OCC?</h3>
+              <p>Airside passes for airline audits and consultancy workshops are issued with 24-hour prior notice through our security desk.</p>
+              <ul class="check-list" style="margin: 1rem 0 0;">
+                <li><span class="check-icon">&#10003;</span><span>35 minutes via Stansted Express from London Liverpool Street</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Direct ramp escort for crew and technical audit teams</span></li>
+              </ul>
+            </div>
+            <div class="h-72 bg-slate-900 flex flex-col items-center justify-center text-white p-6 text-center" style="background: linear-gradient(135deg, #0e1e24, #1b3b47);">
+              <i data-lucide="radar" class="w-12 h-12 text-sky-400 mb-3"></i>
+              <div class="font-bold text-lg">EGSS Global OCC &bull; Gate 12 Airside</div>
+              <div class="text-sm text-white/75 mt-1">Latitude 51.8860&deg; N &bull; Longitude 0.2389&deg; E</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: AOG Escalation Protocol -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Priority Response</span>
+          <h2 class="section-title">24/7 AOG &amp; Diversion Escalation</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>0â€“5 Minutes</h3>
+            <p>OCC Duty Officer acknowledges SITA/AFTN or phone alert and assigns a single-point diversion lead.</p>
+          </article>
+          <article class="card">
+            <h3>5â€“15 Minutes</h3>
+            <p>Emergency PPR, customs/immigration alert, and stand-by GPU/stairs dispatched to the arrival stand.</p>
+          </article>
+          <article class="card">
+            <h3>Post-Arrival</h3>
+            <p>MRO coordination, spares courier clearance, and crew rest hotel blocks confirmed on stand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: FAQ Link Banner -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Looking for Permit Lead Times or Billing Policies?</h2>
+            <p>Browse our comprehensive operational FAQ covering stations, permits, credit lines, and safety audits.</p>
+          </div>
+          <a href="faq.html" class="header-cta" style="padding: 0.9rem 1.8rem;">View Global FAQs</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/form-validation.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

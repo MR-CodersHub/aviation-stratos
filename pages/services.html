@@ -1,0 +1,198 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services Stratos Aviation &amp; Airport Services</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-eyebrow">Service Portfolio</div>
+        <h1>Ground Handling, Flight Support &amp; Aviation Consultancy</h1>
+        <p>
+          Select any service below to inspect full operational deliverables, turnaround SLAs, FAQs, and transparent station pricing tiers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2: SLA Metrics Strip -->
+    <section class="metrics-strip">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-value">25 min</div>
+            <div class="metric-label">Narrow-Body Turnaround SLA</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">15 min</div>
+            <div class="metric-label">OCC Permit &amp; Dispatch Response</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">120+</div>
+            <div class="metric-label">Active Handling Stations</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">100%</div>
+            <div class="metric-label">Transparent Single-Invoice Billing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Filterable Services Directory -->
+    <section class="section">
+      <div class="container">
+        <div class="tabs-bar" role="tablist" aria-label="Filter services by division">
+          <button class="tab-btn active" data-service-tab="all" role="tab">All Divisions</button>
+          <button class="tab-btn" data-service-tab="ground-handling" role="tab">Ground Handling</button>
+          <button class="tab-btn" data-service-tab="flight-support" role="tab">Flight Support</button>
+          <button class="tab-btn" data-service-tab="consultancy" role="tab">Aviation Consultancy</button>
+        </div>
+
+        <!-- Ground Handling -->
+        <div id="ground-handling" data-service-category="ground-handling" class="mb-16">
+          <div class="section-header">
+            <span class="section-kicker">01 &bull; Airside &amp; Terminal</span>
+            <h2 class="section-title">Ground Handling Services</h2>
+            <p class="section-desc">
+              Safe, rapid aircraft turnarounds supported by trained ramp crews, loadmasters, and modern ground support equipment.
+            </p>
+          </div>
+          <div class="grid-3">
+            <article class="card">
+              <div class="card-icon"><i data-lucide="plane-landing" class="w-6 h-6"></i></div>
+              <h3>Ramp &amp; Aircraft Marshalling</h3>
+              <p>Precision wing-walking, chocking, pushback, towing, GPU/ASU/ACU connection, and potable water &amp; lavatory servicing.</p>
+              <a href="service-details.html?id=ramp-marshalling" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-lucide="users" class="w-6 h-6"></i></div>
+              <h3>Passenger &amp; VIP Concierge</h3>
+              <p>Check-in, boarding gate management, PRM assistance, tarmac limousine transfers, and dedicated VIP lounge escort.</p>
+              <a href="service-details.html?id=vip-concierge" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-lucide="snowflake" class="w-6 h-6"></i></div>
+              <h3>Cargo ULD &amp; Winter De-Icing</h3>
+              <p>ULD build-up, weight &amp; balance load control, dangerous goods screening, and Type I/IV winter de-icing operations.</p>
+              <a href="service-details.html?id=cargo-deicing" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Flight Support -->
+        <div id="flight-support" data-service-category="flight-support" class="mb-16">
+          <div class="section-header">
+            <span class="section-kicker">02 &bull; 24/7 Operations Control</span>
+            <h2 class="section-title">Global Flight Support</h2>
+            <p class="section-desc">
+              End-to-end trip planning, regulatory clearances, and fuel logistics coordinated from our 24/7 Operations Control Centers.
+            </p>
+          </div>
+          <div class="grid-2">
+            <article class="card">
+              <div class="card-icon"><i data-lucide="file-check-2" class="w-6 h-6"></i></div>
+              <h3>Overflight &amp; Landing Permits</h3>
+              <p>Diplomatic, charter, and scheduled landing/overflight clearances secured directly through civil aviation authorities worldwide.</p>
+              <a href="service-details.html?id=permits-clearance" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-lucide="navigation" class="w-6 h-6"></i></div>
+              <h3>24/7 Flight Dispatch &amp; Fuel Release</h3>
+              <p>CFMU/Eurocontrol &amp; FAA-compliant ATC flight plans, NOTAMs, Jet-A1/SAF fuel release, and real-time flight following.</p>
+              <a href="service-details.html?id=flight-dispatch" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Aviation Consultancy -->
+        <div id="consultancy" data-service-category="consultancy">
+          <div class="section-header">
+            <span class="section-kicker">03 &bull; Strategic Advisory</span>
+            <h2 class="section-title">Aviation Consultancy</h2>
+            <p class="section-desc">
+              Practical operational advisory for airport authorities, FBO developers, and airlines scaling into new stations.
+            </p>
+          </div>
+          <div class="grid-2">
+            <article class="card">
+              <div class="card-icon"><i data-lucide="clipboard-check" class="w-6 h-6"></i></div>
+              <h3>Airport Ops, ORAT &amp; Safety Consultancy</h3>
+              <p>Time-motion turnaround audits, FBO terminal readiness (ORAT), SMS design, and IATA ISAGO / IBAC IS-BAH pre-audit coaching.</p>
+              <a href="service-details.html?id=aviation-consultancy" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+            <article class="card">
+              <div class="card-icon"><i data-lucide="bar-chart-3" class="w-6 h-6"></i></div>
+              <h3>GSE Fleet &amp; Stand Capacity Modeling</h3>
+              <p>Data-backed apron geometry modeling, electric GSE transition roadmaps, and peak-hour gate allocation strategies.</p>
+              <a href="service-details.html?id=aviation-consultancy" class="card-link">View Details &amp; Pricing &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Operational Process -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-kicker">Workflow</span>
+          <h2 class="section-title">How Every Mission Is Executed</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="section-kicker">Step 01</span>
+            <h3>Request &amp; Slot Lock</h3>
+            <p>Submit tail, route, or station scope. Our OCC locks PPR, slots, and overflight permits within minutes.</p>
+          </article>
+          <article class="card">
+            <span class="section-kicker">Step 02</span>
+            <h3>Pre-Arrival Ramp Staging</h3>
+            <p>GSE, fuel bowsers, and turnaround coordinators stage on stand 20 minutes prior to wheels-down.</p>
+          </article>
+          <article class="card">
+            <span class="section-kicker">Step 03</span>
+            <h3>Post-Flight Reconciliation</h3>
+            <p>Receive timestamped turnaround logs and one consolidated invoice with zero hidden station fees.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Build a Custom Station or Fleet Support Package</h2>
+            <p>Share your route schedule or upcoming mission and receive a station-by-station handling &amp; permit quote.</p>
+          </div>
+          <a href="contact.html" class="header-cta" style="padding: 0.9rem 1.8rem; font-size: 0.95rem;">Request Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/data.js"></script>
+  <script src="../src/js/services.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

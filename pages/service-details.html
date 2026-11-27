@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Details Stratos</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Dynamic Service Hero -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-eyebrow" id="serviceDetailEyebrow">Aviation Service</div>
+        <h1 id="serviceDetailTitle">Loading Service Details...</h1>
+        <p id="serviceDetailTagline">Precision aviation operations tailored to your fleet.</p>
+      </div>
+    </section>
+
+    <!-- Sections 2â€“5 dynamically rendered by src/js/services.js based on ?id=... -->
+    <div id="serviceDetailMount"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/data.js"></script>
+  <script src="../src/js/services.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

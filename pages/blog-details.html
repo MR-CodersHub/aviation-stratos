@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article Details Stratos Insights</title>
+  <link rel="icon" type="image/png" href="../assets/images/stratos-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="../src/css/styles.css" />
+</head>
+<body>
+
+  <div id="site-navbar"></div>
+
+  <main>
+    <!-- Section 1: Dynamic Article Hero -->
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="page-eyebrow" id="blogDetailEyebrow">Operational Briefing</div>
+        <h1 id="blogDetailTitle">Loading Article...</h1>
+        <p id="blogDetailMeta">Stratos Insights</p>
+      </div>
+    </section>
+
+    <!-- Section 2 & 3: Article Body + Sidebar (Loaded dynamically via ?id=...) -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <article id="blogArticleMount"></article>
+          <aside id="blogSidebarMount"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Global Standards Strip -->
+    <section class="metrics-strip">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="metric-value">120+</div>
+            <div class="metric-label">Stations Worldwide</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">48K+</div>
+            <div class="metric-label">Annual Turnarounds</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">24/7</div>
+            <div class="metric-label">Licensed OCC Dispatch</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-value">15 min</div>
+            <div class="metric-label">Urgent Permit SLA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: CTA Banner -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Put These Operational Standards to Work on Your Fleet</h2>
+            <p>Connect with our ramp directors or flight dispatch team for immediate station support.</p>
+          </div>
+          <a href="contact.html" class="header-cta" style="padding: 0.9rem 1.8rem;">Request Dispatch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="../src/js/navbar.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script src="../src/js/data.js"></script>
+  <script src="../src/js/blog.js"></script>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>
